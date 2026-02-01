@@ -1,0 +1,49 @@
+# End-to-End ML Pipelines Repository
+
+This repository contains multiple Python scripts demonstrating **complete data processing and machine learning pipelines** using real-world datasets. The purpose of this repo is to showcase practical skills in:
+
+- Data loading, cleaning, and preprocessing
+- Exploratory data analysis (EDA)
+- Feature engineering
+- Regression and classification modeling
+- Supervised and unsupervised learning
+- Visualization and insights generation
+
+Each script is a **modular component** of a full pipeline, which can be combined to perform end-to-end ML workflows.
+
+---
+
+## Current File: `eda_numpy_pandas.py`
+
+This file demonstrates **data analysis and visualization using NumPy and Pandas**. It covers:
+
+### Tasks Performed
+
+1. **NumPy Operations**
+   - Create 2D arrays with random integers
+   - Calculate min, max, mean, and standard deviation
+   - Reshape arrays and perform element-wise multiplication
+
+2. **Pandas Operations**
+   - Create a DataFrame and inspect rows/columns
+   - Add computed columns (e.g., total scores)
+   - Sort and save DataFrames to CSV
+   - Load saved CSV files
+
+3. **Student Scores Dataset Analysis**
+   - Load CSV dataset of student exam scores
+   - Handle missing or invalid data
+   - Perform statistical analysis per subject (mean, median, min, max, std)
+   - Identify highest and lowest scoring subjects
+   - Compute overall student percentages
+   - Identify top-performing students
+   - Analyze correlations between subjects
+   - Identify students passing all subjects and advanced analysis
+   - Visualize distributions and relationships using histograms, boxplots, and scatter plots
+
+### Key Features
+
+- Clean **NumPy and Pandas workflow**
+- Handles missing data efficiently
+- Includes clear visualizations using `matplotlib` and `seaborn`
+- Modular code for integration into larger ML pipelines
